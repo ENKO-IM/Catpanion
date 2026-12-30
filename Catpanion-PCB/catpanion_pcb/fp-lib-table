@@ -1,0 +1,8 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ABM8-272-T3") (type "KiCad") (uri "${KIPRJMOD}/libs/ABM8-272-T3") (options "") (descr ""))
+	(lib (name "PTS815_SJK_250_SMTR_LFS") (type "KiCad") (uri "${KIPRJMOD}/libs/PTS815_SJK_250_SMTR_LFS/footprints.pretty") (options "") (descr ""))
+	(lib (name "ul_VEML7700-TR") (type "KiCad") (uri "${KIPRJMOD}/libs/ul_VEML7700-TR/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "BQ25180YBGR") (type "KiCad") (uri "${KIPRJMOD}/libs/BQ25180YBGR/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "LibLoader") (type "KiCad") (uri "C:/Users/ENKO/Documents/samacsys_libs/SamacSys_Parts.pretty") (options "") (descr ""))
+)
